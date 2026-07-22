@@ -1,0 +1,157 @@
+/* ==========================================================================
+   Cricobeat – Bhandari Cricket Arena
+   Responsive Stylesheet (assets/css/responsive.css)
+   ========================================================================== */
+
+/* Ultra Wide Screens (1920px & above) */
+@media (min-width: 1920px) {
+  .container {
+    max-width: 1600px;
+  }
+  .hero-main-title {
+    font-size: 5.5rem;
+  }
+}
+
+/* Large Desktop (1440px - 1600px) */
+@media (max-width: 1600px) {
+  .container {
+    max-width: 1320px;
+  }
+}
+
+/* Desktop & Laptop (1200px - 1439px) */
+@media (max-width: 1439px) {
+  .hero-main-title {
+    font-size: 4.2rem;
+  }
+  .section-title {
+    font-size: 2.2rem;
+  }
+}
+
+/* Medium Desktop & Tablet Landscape (992px - 1199px) */
+@media (max-width: 1199px) {
+  .hero-main-title {
+    font-size: 3.5rem;
+  }
+  .hero-player-cutout img {
+    max-height: 480px;
+  }
+  .cta-banner-title {
+    font-size: 1.8rem;
+  }
+  .nav-link {
+    padding: 8px 10px !important;
+    font-size: 0.82rem;
+  }
+  .inner-hero-title {
+    font-size: 2.8rem;
+  }
+}
+
+/* Tablet Portrait & Mobile Landscape (768px - 991px) */
+@media (max-width: 991px) {
+  .main-header {
+    padding: 10px 0;
+  }
+  .navbar-collapse {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 20px;
+    margin-top: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+  }
+  .nav-link.active::after {
+    display: none;
+  }
+  .hero-section {
+    padding: 60px 0 40px;
+    text-align: center;
+  }
+  .hero-sub-badge, .hero-btns {
+    justify-content: center;
+  }
+  .hero-description {
+    margin: 0 auto 30px;
+  }
+  .hero-player-cutout img {
+    max-height: 400px;
+    margin-top: 30px;
+  }
+  .cta-banner-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  .footer-col-title {
+    margin-top: 20px;
+  }
+  .inner-hero-title {
+    font-size: 2.4rem;
+  }
+  .about-img-box {
+    margin-bottom: 30px;
+  }
+}
+
+/* Mobile Devices (576px - 767px) */
+@media (max-width: 767px) {
+  .hero-main-title {
+    font-size: 2.8rem;
+  }
+  .section-title {
+    font-size: 1.8rem;
+  }
+  .section-header {
+    margin-bottom: 30px;
+  }
+  .btn-primary-green, .btn-outline-white {
+    width: 100%;
+    padding: 12px 18px;
+  }
+  .contact-info-card {
+    padding: 18px;
+  }
+  .contact-form-box {
+    padding: 22px;
+  }
+  .inner-hero-section {
+    padding: 70px 0 40px;
+  }
+  .inner-hero-title {
+    font-size: 2rem;
+  }
+  .whatsapp-float {
+    width: 50px;
+    height: 50px;
+    font-size: 1.5rem;
+    bottom: 18px;
+    right: 18px;
+  }
+  .about-badge-num {
+    font-size: 1.8rem;
+  }
+}
+
+/* Extra Small Mobile (below 576px) */
+@media (max-width: 575px) {
+  .hero-main-title {
+    font-size: 2.2rem;
+  }
+  .brand-name {
+    font-size: 1.1rem;
+  }
+  .brand-subtitle {
+    font-size: 0.55rem;
+  }
+  .brand-logo-img {
+    height: 38px;
+  }
+  .cta-banner-title {
+    font-size: 1.4rem;
+  }
+  .gallery-item {
+    height: 180px;
+  }
+}

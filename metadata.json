@@ -1,0 +1,6 @@
+{
+  "name": "Cricobeat – Bhandari Cricket Arena",
+  "description": "Premier Cricket Academy and Arena in Kharghar offering net practice, coaching, bowling machine, and world-class facilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
